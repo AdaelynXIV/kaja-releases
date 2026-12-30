@@ -6,12 +6,11 @@
 
 Save video, audio and GIFs on Android.
 
-[![Release](https://img.shields.io/github/v/release/AdaelynXIV/kaja-releases?style=flat-square&color=FF9A3D&labelColor=151A33&label=release)](https://github.com/AdaelynXIV/kaja-releases/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/AdaelynXIV/kaja-releases/total?style=flat-square&color=3040D6&labelColor=151A33)](https://github.com/AdaelynXIV/kaja-releases/releases)
+[![Version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FAdaelynXIV%2Fkaja-releases%2Fdownload%2Fupdate.json&query=%24.versionName&style=flat-square&color=FF9A3D&labelColor=151A33&label=version)](https://github.com/AdaelynXIV/kaja-releases/raw/download/Kaja.apk)
 ![Android 10+](https://img.shields.io/badge/Android-10%2B-3040D6?style=flat-square&labelColor=151A33&logo=android&logoColor=white)
 [![yt-dlp](https://img.shields.io/badge/powered_by-yt--dlp-3040D6?style=flat-square&labelColor=151A33)](https://github.com/yt-dlp/yt-dlp)
 
-[**Download the latest APK**](https://github.com/AdaelynXIV/kaja-releases/releases/latest)
+[**Download the latest APK**](https://github.com/AdaelynXIV/kaja-releases/raw/download/Kaja.apk)
 
 </div>
 
@@ -28,7 +27,7 @@ Save video, audio and GIFs on Android.
 
 Needs Android 10 or newer on a 64-bit ARM phone.
 
-1. Download the APK from [Releases](https://github.com/AdaelynXIV/kaja-releases/releases/latest).
+1. Download [Kaja.apk](https://github.com/AdaelynXIV/kaja-releases/raw/download/Kaja.apk).
 2. Open it and allow installs from your browser if asked.
 
 Later versions install from Settings in the app.
