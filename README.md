@@ -19,7 +19,10 @@ Save video, audio and GIFs on Android.
 - Paste or share a link, pick a format, download
 - MP4, MKV, WebM, MOV, MP3, M4A, Opus, FLAC and WAV
 - GIF editor with trimming, live preview and small file sizes
-- Editor for saved files: trim, crop, rotate, volume, speed and format
+- Editor for any video, audio file or GIF: trim, crop, text, volume, speed and format
+- Fit videos and GIFs under a size limit
+- Pick videos from a playlist
+- Download copied links from any app with a floating button
 - Custom covers, file names and tags
 - Every yt-dlp option, tucked away until you want it
 - App, yt-dlp and ffmpeg updates from inside the app
